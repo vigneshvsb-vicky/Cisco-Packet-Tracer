@@ -1,0 +1,92 @@
+# Day 01 – Telnet Configuration
+
+## Objective
+
+To configure Telnet access on a Cisco switch using Cisco Packet Tracer.
+
+## Tools Used
+
+- Cisco Packet Tracer
+- Cisco 2960 Switch
+- Cisco 1941 Router
+- PC-PT
+
+## Network Topology
+
+PC → Switch → Router
+
+## IP Addressing
+
+| Device | Interface          | IP Address  |
+| ------ | ------------------ | ----------- |
+| PC     | FastEthernet0      | 192.168.1.1 |
+| Switch | VLAN 1             | 192.168.1.2 |
+| Router | GigabitEthernet0/1 | 192.168.1.3 |
+
+Subnet Mask: 255.255.255.0
+
+## Switch Configuration
+
+```bash
+enable
+configure terminal
+
+interface vlan 1
+ip address 192.168.1.2 255.255.255.0
+no shutdown
+
+username cisco password 0 cisco123
+enable secret cisco123
+
+line vty 0 4
+login local
+transport input telnet
+
+end
+write memory
+```
+
+## Router Configuration
+
+```bash
+enable
+configure terminal
+
+interface gigabitEthernet 0/1
+ip address 192.168.1.3 255.255.255.0
+no shutdown
+
+end
+write memory
+```
+
+## Verification
+
+From PC command prompt:
+
+```bash
+ping 192.168.1.2
+telnet 192.168.1.2
+```
+
+## What I Learned
+
+- Basic Cisco switch configuration
+- VLAN 1 management IP configuration
+- VTY line configuration
+- Local username authentication
+- Telnet remote access
+
+## Practice Status
+
+- [ ] Network topology created
+- [ ] Switch management IP configured
+- [ ] VTY login configured
+- [ ] PC IP configuration verified
+- [ ] Router IP configuration verified
+- [ ] Ping connectivity verified
+- [ ] Telnet login tested
+
+## Note
+
+This is a beginner networking lab. Telnet sends credentials without encryption. SSH is preferred for secure remote management.
