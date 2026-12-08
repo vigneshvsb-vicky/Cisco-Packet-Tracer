@@ -1,2 +1,10 @@
-# Cisco-Packet-Tracer
- Hands-on computer networking journey using Cisco Packet Tracer. Daily networking labs, configurations and practical projects.
+# Cisco Packet Tracer Projects
+
+Hands-on computer networking labs, configurations, and practical projects created using Cisco Packet Tracer.
+
+## Projects
+
+1. [Simple LAN Ping Test](./Simple-LAN-Ping-Test/README.md)
+2. [Connecting Two Different LANs Using a Router](./Connecting-Two-Different-LANs-Using-Router/README.md)
+
+More networking labs will be added as I continue learning.
