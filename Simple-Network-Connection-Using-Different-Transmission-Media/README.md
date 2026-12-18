@@ -55,11 +55,11 @@ The ping test resolved cisco.com to 208.67.220.220 and received 4 replies.
 
 ### Network Topology
 
-![Cisco Packet Tracer network topology](./network-topology.jpg)
+![Cisco Packet Tracer network topology](./Screenshot%202026-12-18%20195333.png)
 
 ### PC DHCP and Ping Test
 
-![PC DHCP configuration and successful ping test](./ping-test.jpg)
+![PC DHCP configuration and successful ping test](./Screenshot%202026-12-18%20195420.png)
 
 ## What I Learned
 
@@ -74,7 +74,7 @@ The ping test resolved cisco.com to 208.67.220.220 and received 4 replies.
 - [x] Network topology created
 - [x] PC received DHCP configuration
 - [x] DNS resolution and ping test successful
-- [x] Topology and ping screenshots uploaded
+- [x] Original colour topology and ping screenshots uploaded
 - [ ] Packet Tracer `.pkt` file uploaded
 
 ## Note
