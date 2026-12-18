@@ -51,6 +51,16 @@ The ping test resolved cisco.com to 208.67.220.220 and received 4 replies.
 | Packets received | 4 |
 | Packets lost | 0 (0% loss) |
 
+## Screenshots
+
+### Network Topology
+
+![Cisco Packet Tracer network topology](./network-topology.jpg)
+
+### PC DHCP and Ping Test
+
+![PC DHCP configuration and successful ping test](./ping-test.jpg)
+
 ## What I Learned
 
 - Connecting wired and wireless devices to a home router
@@ -59,18 +69,12 @@ The ping test resolved cisco.com to 208.67.220.220 and received 4 replies.
 - Using `ipconfig /release` and `ipconfig /renew`
 - Testing DNS resolution and network connectivity using `ping`
 
-## Screenshots
-
-The topology and successful ping screenshots are intended to be stored in this folder:
-- `network-topology.png`
-- `ping-test.png`
-
 ## Project Status
 
 - [x] Network topology created
 - [x] PC received DHCP configuration
 - [x] DNS resolution and ping test successful
-- [ ] Screenshots uploaded to this GitHub folder
+- [x] Topology and ping screenshots uploaded
 - [ ] Packet Tracer `.pkt` file uploaded
 
 ## Note
